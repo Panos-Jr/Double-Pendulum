@@ -1,0 +1,17 @@
+# SIMULATED illustrative data - not measurements; standard errors assume white noise and are lower bounds
+model,parameter,value,standard_error_white_noise,unit
+ideal point-mass,b1,0.0057879,0.0014,N m s
+ideal point-mass,b2,0.019833,0.0049,N m s
+ideal point-mass,off1,-2.8648,0.79,deg
+ideal point-mass,off2,1.4113,0.9,deg
+"rigid body, a-priori estimates",b1,0.0017749,0.00011,N m s
+"rigid body, a-priori estimates",b2,0.00061683,7.7e-06,N m s
+"rigid body, a-priori estimates",off1,-0.50908,0.035,deg
+"rigid body, a-priori estimates",off2,0.89871,0.042,deg
+"rigid body, calibrated upper arm",b1,0.0014387,2.2e-05,N m s
+"rigid body, calibrated upper arm",b2,0.00074146,1.8e-06,N m s
+"rigid body, calibrated upper arm",off1,0.095639,0.0083,deg
+"rigid body, calibrated upper arm",off2,0.56181,0.0098,deg
+"rigid body, calibrated upper arm",a1,0.13172,8e-05,m
+"rigid body, calibrated upper arm",k1,0.089641,3.7e-05,m
+"rigid body, calibrated upper arm",I1O (derived),0.012617,,kg m^2

@@ -1,0 +1,5 @@
+# SIMULATED illustrative data - not measurements; separation of two calibrated-model runs started 0.3 deg apart in theta1
+release_deg,D_1s_deg,D_2s_deg,D_5s_deg,D_10s_deg,D_20s_deg,D_max_deg
+42/-24,0.87,1.67,0.73,0.94,0.59,3.12
+60/-30,0.18,10.33,9.12,4.97,2.66,19.94
+80/0,20.28,41.08,13.40,30.01,6.10,104.49

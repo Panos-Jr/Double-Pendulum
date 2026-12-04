@@ -1,0 +1,14 @@
+# SIMULATED illustrative data - not measurements
+model,window,RMSE_theta1_deg,RMSE_theta2_deg,combined_RMSE_deg
+ideal point-mass,calibration 0-8 s (fitted),12.059,24.834,27.578
+ideal point-mass,validation 8 s-end (predicted),19.566,25.736,32.336
+ideal point-mass,whole record,17.428,25.439,30.836
+ideal point-mass,first |residual| > 10 deg (s),,,0.199
+"rigid body, a-priori estimates",calibration 0-8 s (fitted),0.930,1.583,1.837
+"rigid body, a-priori estimates",validation 8 s-end (predicted),1.455,3.412,3.711
+"rigid body, a-priori estimates",whole record,1.304,2.934,3.212
+"rigid body, a-priori estimates",first |residual| > 10 deg (s),,,inf
+"rigid body, calibrated upper arm",calibration 0-8 s (fitted),0.168,0.333,0.373
+"rigid body, calibrated upper arm",validation 8 s-end (predicted),0.362,0.622,0.720
+"rigid body, calibrated upper arm",whole record,0.311,0.543,0.626
+"rigid body, calibrated upper arm",first |residual| > 10 deg (s),,,inf

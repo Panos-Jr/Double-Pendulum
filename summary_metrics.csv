@@ -1,0 +1,46 @@
+# SIMULATED illustrative data - not measurements
+quantity,value,unit,note
+recording duration,25.0002,s,whole clip
+analysed duration after release,23.9862,s,
+mean sampling frequency,59.9484,Hz,
+dropped frames,5,frames,
+timing jitter (rms),0.349637,ms,
+gap samples left after resampling,9,samples,"gaps > 3 frames, kept as gaps"
+angle noise theta1,0.140299,deg,from |OP| scatter
+angle noise theta2,0.352441,deg,from |PB| scatter
+release time in clip,1.00193,s,"fitted, sub-frame"
+theta1(0),42.0188,deg,"held angle, u = 0.019 deg"
+theta2(0),-23.3721,deg,"held angle, u = 0.059 deg"
+omega1(0),0,rad/s,held release; u = 0.022 rad/s
+omega2(0),0,rad/s,held release; u = 0.067 rad/s
+theta1 range,-35.3 to 41.4,deg,
+max |omega1|,5.76934,rad/s,Savitzky-Golay
+max |alpha1|,50.268,rad/s^2,noise ~1.9 rad/s^2
+theta2 range,-85.1 to 76.0,deg,
+max |omega2|,14.6078,rad/s,Savitzky-Golay
+max |alpha2|,99.3519,rad/s^2,noise ~4.8 rad/s^2
+fraction of time with both |theta| < 10 deg,15.5772,%,
+sin(theta)/theta error at max theta1,8.47912,%,at 41 deg
+sin(theta)/theta error at max theta2,32.9345,%,at 85 deg
+calibrated model validation residual mean (both angles),-0.0282408,deg,
+calibrated model validation residual sd (both angles),0.507898,deg,
+validation residual 5th-95th percentile,-0.83 to 0.87,deg,
+validation residual lag-1 autocorrelation (theta1),0.91931,,"near 1 = systematic model error, near 0 = noise"
+"total energy, first second (data estimate, calibrated constants)",0.468109,J,1 s mean centred at 0.51 s
+"total energy, last second (data estimate)",0.127008,J,1 s mean centred at 23.49 s
+energy dissipated (data estimate),0.341101,J,
+mean dissipated power,0.0148392,W,
+energy at release (calibrated model),0.508408,J,
+"energy at end (calibrated model, viscous only)",0.12566,J,
+"energy drift, calibrated model with b = 0",6.9844e-10,J,numerical error
+"energy decay time constant, whole record (exp fit)",20.9174,s,R^2 = 0.852
+"energy decay time constant, 0-6 s",7.38367,s,faster early: amplitude-dependent loss
+"energy decay time constant, 6 s-end",35.3066,s,
+theta1 envelope,no exponential fit,,"envelope not exponential (log-linear R^2 = 0.00, slope +0.001/s)"
+theta2 envelope,no exponential fit,,"envelope not exponential (log-linear R^2 = 0.05, slope -0.016/s)"
+model spread from initial-state uncertainty at 2 s,0.19 / 0.41,deg (theta1/theta2),40 runs
+model spread from initial-state uncertainty at 5 s,0.08 / 0.20,deg (theta1/theta2),40 runs
+model spread from initial-state uncertainty at 10 s,0.13 / 0.16,deg (theta1/theta2),40 runs
+model spread from initial-state uncertainty at 20 s,0.10 / 0.18,deg (theta1/theta2),40 runs
+numerical error at rtol = 1e-10 (used),1.36e-08,deg,max over record
+"calibrated model error (validation RMSE, combined)",0.72,deg,physical model error
